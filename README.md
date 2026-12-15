@@ -115,7 +115,7 @@ The database initialization script creates a demo administrator account.
 
 | Field | Details |
 |---|---|
-| Admin ID | ADMIN |
+| Admin ID | admin |
 | Password | admin123 |
 | Role | Administrator |
 
